@@ -2,7 +2,7 @@
 title: "Research"
 date: 2024-04-29
 draft: false
-description: "a description"
+description: "Academic profiles, publications, and research links across ORCID, Lattes, Zotero, ResearchGate, Academia, and Google Scholar"
 ---
 
 

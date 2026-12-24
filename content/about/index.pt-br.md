@@ -2,7 +2,7 @@
 title: "Sobre"
 date: 2024-04-29
 draft: false
-description: "a description"
+description: "Formação acadêmica, interesses de pesquisa e habilidades técnicas em Humanidades Digitais, Análise de Dados e Desenvolvimento"
 ---
 
 Minha jornada acadêmica em História, abrangendo tanto os estudos de graduação quanto de mestrado, me levou aos campos transformadores da História Digital e das Humanidades Digitais. Essas áreas não apenas aprofundaram minha compreensão das narrativas históricas na era digital, mas também me apresentaram ao mundo dinâmico da Programação, Ciência de Dados, Linux e tecnologias de Código Aberto.
@@ -28,10 +28,8 @@ Visite [Universitas](https://universitas-io.github.io) para ter serviços acadê
             <td style="vertical-align: middle; padding: 8px;">Doutorando em Ciência Política</td>
         </tr>
         <tr>
-            <td rowspan="4" style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="ufjf.png"/></td>
-            <td rowspan="4" style="vertical-align: middle; padding: 8px;"><a href="https://ufjf.br/international/" target="_blank">Universidade Federal de Juiz de Fora</a></td>
-        </tr>
-        <tr>
+            <td rowspan="3" style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="ufjf.png"/></td>
+            <td rowspan="3" style="vertical-align: middle; padding: 8px;"><a href="https://ufjf.br/international/" target="_blank">Universidade Federal de Juiz de Fora</a></td>
             <td style="vertical-align: middle; padding: 8px;">Mestrado em História</td>
         </tr>
         <tr>
@@ -40,34 +38,22 @@ Visite [Universitas](https://universitas-io.github.io) para ter serviços acadê
         <tr>
             <td style="vertical-align: middle; padding: 8px;">Bacharelado em História</td>
         </tr>
-        <thead>
         <tr>
-            <th></th>
-        </tr>
-        </thead>
-        <tr>
-            <td rowspan="2" style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="pucminas.png"/></td>
-            <td rowspan="2" style="vertical-align: middle; padding: 8px;"><a href="http://portal.pucminas.br/ari/" target="_blank">Pontifícia Universidade Católica de Minas Gerais</a></td>
+            <td style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="pucminas.png"/></td>
+            <td style="vertical-align: middle; padding: 8px;"><a href="http://portal.pucminas.br/ari/" target="_blank">Pontifícia Universidade Católica de Minas Gerais</a></td>
             <td style="vertical-align: middle; padding: 8px;">Tecnólogo em Análise e Desenvolvimento de Sistemas</td>
         </tr>
-        <thead>
         <tr>
-            <th>Treinamento Adicional</th>
+            <th colspan="3" style="text-align: left; padding: 8px;">Treinamento Adicional</th>
         </tr>
-        </thead>
         <tr>
-            <td rowspan="2" style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="usp.png"/></td>
-            <td rowspan="2" style="vertical-align: middle; padding: 8px;"><a href="https://mbauspesalq.com/en" target="_blank">Universidade de São Paulo</a></td>
+            <td style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="usp.png"/></td>
+            <td style="vertical-align: middle; padding: 8px;"><a href="https://mbauspesalq.com/en" target="_blank">Universidade de São Paulo</a></td>
             <td style="vertical-align: middle; padding: 8px;">Análise de Dados com Python</td>
         </tr>
-        <thead>
         <tr>
-            <th></th>
-        </tr>
-        </thead>
-        <tr>
-            <td rowspan="2" style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="uft.png"/></td>
-            <td rowspan="2" style="vertical-align: middle; padding: 8px;"><a href="https://www.uft.edu.br/" target="_blank">Universidade Federal do Tocantins</a></td>
+            <td style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="uft.png"/></td>
+            <td style="vertical-align: middle; padding: 8px;"><a href="https://www.uft.edu.br/" target="_blank">Universidade Federal do Tocantins</a></td>
             <td style="vertical-align: middle; padding: 8px;">Mineração, Modelagem de Tópicos e Análise Multivariada de Dados Textuais do YouTube</td>
         </tr>
     </tbody>
@@ -102,6 +88,7 @@ Visite [Universitas](https://universitas-io.github.io) para ter serviços acadê
                 <li>Extração de Dados | BeautifulSoup | Scrapy</li>
             </ul>
         </td>
+        </tr>
     </tbody>
 </table>
 <table>
@@ -162,5 +149,4 @@ Visite [Universitas](https://universitas-io.github.io) para ter serviços acadê
         </tr>
     </tbody>
 </table>
-<table>
 </div>

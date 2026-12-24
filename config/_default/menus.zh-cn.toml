@@ -19,7 +19,6 @@ weight = 30
 [[main]]
 name = "项目"
 weight = 40
-pageRef = "projects"
 
 
 [[main]]
@@ -63,15 +62,6 @@ weight = 80
 pre = "orcid"
 url = "https://orcid.org/0000-0001-6686-7182"
 identifier = "eeoCMXEGZk"
-
-[[footer]]
-none = "none"
-
-[[footer]]
-name = "文章"
-pageRef = "posts"
-identifier = "CsX5EYuCL2"
-weight = 2
 
 [[footer]]
 name = "标签"

@@ -14,8 +14,8 @@ title = "寇杰瑞@web:~$"
 [params.author]
   name = "寇杰瑞"
   image = "geraldohomero.jpg"
-  headline = "Geraldo Homero <br><br>研究员 @ Unicamp  <br> 数字人文 | Python | C# | JavaScript <br><br>  政治学博士生, 坎皮纳斯州立大学"
-  bio = "**研究员** | 数字历史 | 数字人文 | 数据分析 | Python  <br> **开发者** | C# | .NET | JavaScript | React.js "
+  headline = "Geraldo Homero <br><br>研究员 @ Unicamp  <br> 数字人文 | Python | Linux | TypeScript <br><br>  政治学博士生, 坎皮纳斯州立大学"
+  bio = "**研究员** | 数字历史 | 数字人文 | 数据分析 | Python  <br> **开发者** | Linux | GTK4 | TypeScript | C# | .NET | JavaScript"
   links = [
     { linkedin = "https://www.linkedin.com/in/geraldohomero/" },
     { github = "https://github.com/geraldohomero" },

@@ -63,15 +63,6 @@ identifier = "eeoCMXJfZk"
 
 
 [[footer]]
-none = "none"
-
-[[footer]]
-name = "posts"
-pageRef = "posts"
-identifier = "DkX5LToCR8"
-weight = 2
-
-[[footer]]
 name = "tags"
 pageRef = "tags"
 identifier = "mYVU27jzZj"

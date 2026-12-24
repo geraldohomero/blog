@@ -2,7 +2,7 @@
 title: "About"
 date: 2024-04-29
 draft: false
-description: "a description"
+description: "Academic background, research interests, and technical skills in Digital Humanities, Data Analysis, and Software Development"
 ---
 My academic journey in History, spanning both undergraduate and master’s studies, led me to the transformative fields of Digital History and Digital Humanities. These areas not only deepened my understanding of historical narratives in the digital age but also introduced me to the dynamic world of Programming, Data Science, Linux, and Open Source technologies.
 
@@ -27,44 +27,32 @@ Visit [Universitas](https://universitas-io.github.io/en) to get personalized aca
             <td style="vertical-align: middle; padding: 8px;">Ph.D. student in Political Science</td>
         </tr>
         <tr>
-            <td rowspan=4 style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="ufjf.png"/></td>
-            <td rowspan=4 style="vertical-align: middle; padding: 8px;"><a href="https://ufjf.br/international/" target="_blank">Federal University of Juiz de Fora</a></td>            
-        <tr>
-            <td style="vertical-align: middle; padding: 8px;">M.A. in History</td> 
+            <td rowspan="3" style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="ufjf.png"/></td>
+            <td rowspan="3" style="vertical-align: middle; padding: 8px;"><a href="https://ufjf.br/international/" target="_blank">Federal University of Juiz de Fora</a></td>
+            <td style="vertical-align: middle; padding: 8px;">M.A. in History</td>
         </tr>
         <tr>
-            <td style="vertical-align: middle; padding: 8px;">B.Ed.in History</td>
+            <td style="vertical-align: middle; padding: 8px;">B.Ed. in History</td>
         </tr>
         <tr>
             <td style="vertical-align: middle; padding: 8px;">B.A. in History</td>
         </tr>
-        <thead>
         <tr>
-            <th></th>
-        </tr>
-        </thead>
-        <tr>
-            <td rowspan=2 style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="pucminas.png"/></td>
-            <td rowspan=2 style="vertical-align: middle; padding: 8px;"><a href="http://portal.pucminas.br/ari/" target="_blank">Pontifical Catholic University of Minas Gerais</a></td>
+            <td style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="pucminas.png"/></td>
+            <td style="vertical-align: middle; padding: 8px;"><a href="http://portal.pucminas.br/ari/" target="_blank">Pontifical Catholic University of Minas Gerais</a></td>
             <td style="vertical-align: middle; padding: 8px;">A.S. in Software Analysis and Development</td>
         </tr>
-        <thead>
         <tr>
-            <th>Aditional Training</th>
+            <th colspan="3" style="text-align: left; padding: 8px;">Additional Training</th>
         </tr>
-        </thead>
         <tr>
-            <td rowspan=2 style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="usp.png"/></td>
-            <td rowspan=2 style="vertical-align: middle; padding: 8px;"><a href="https://mbauspesalq.com/en" target="_blank">University of São Paulo</a></td>
+            <td style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="usp.png"/></td>
+            <td style="vertical-align: middle; padding: 8px;"><a href="https://mbauspesalq.com/en" target="_blank">University of São Paulo</a></td>
             <td style="vertical-align: middle; padding: 8px;">Data Analysis with Python</td>
-        <thead>
-        <tr>
-            <th></th>
         </tr>
-        </thead>
         <tr>
-            <td rowspan=2 style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="uft.png"/></td>
-            <td rowspan=2 style="vertical-align: middle; padding: 8px;"><a href="https://www.uft.edu.br/" target="_blank">Federal University of Tocantins</a></td>
+            <td style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="uft.png"/></td>
+            <td style="vertical-align: middle; padding: 8px;"><a href="https://www.uft.edu.br/" target="_blank">Federal University of Tocantins</a></td>
             <td style="vertical-align: middle; padding: 8px;">Mining, Topic Modeling, and Multivariate Analysis of Textual Data from YouTube</td>
         </tr>
     </tbody>
@@ -101,6 +89,7 @@ Visit [Universitas](https://universitas-io.github.io/en) to get personalized aca
                 <li>Data scraping | BeautifulSoup | Scrapy</li>
             </ul>
         </td>
+        </tr>
     </tbody>
 </table>
 <table>
@@ -161,5 +150,4 @@ Visit [Universitas](https://universitas-io.github.io/en) to get personalized aca
         </tr>
     </tbody>
 </table>
-<table>
 </div>

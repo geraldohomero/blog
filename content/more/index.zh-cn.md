@@ -1,8 +1,7 @@
 ---
-title: ""
+title: "更多"
 date: 2023-06-18
-externalUrl: "https://github.com/geraldohomero/blog"
-description: "a description"
+description: "其他项目与计划：Universitas 学术服务与 Info_Guerrilla 博客"
 ---
 
 [![UniversitasImage](https://avatars.githubusercontent.com/u/263271277?s=200&v=4)](https://universitas-io.github.io)

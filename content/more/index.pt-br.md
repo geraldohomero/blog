@@ -1,8 +1,7 @@
 ---
-title: ""
+title: "Mais"
 date: 2023-06-18
-externalUrl: "https://github.com/geraldohomero/blog"
-description: "a description"
+description: "Outros projetos e iniciativas: serviços acadêmicos Universitas e o blog Info_Guerrilla"
 ---
 
 [![UniversitasImage](https://avatars.githubusercontent.com/u/263271277?s=200&v=4)](https://universitas-io.github.io)

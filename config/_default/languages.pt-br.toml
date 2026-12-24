@@ -14,8 +14,8 @@ title = "geraldo@web:~$"
 [params.author]
   name = "Geraldo Homero"
   image = "geraldohomero.jpg"
-  headline = "Pesquisador @ Unicamp  <br> Humanidades Digitais | Python | C# | JavaScript <br><br> Doutorando em Ciência Política, Unicamp"
-  bio = "**Pesquisador** | História Digital | Humanidades Digitais | Análise de Dados | Python  <br> **Desenvolvedor** | C# | .NET | JavaScript | React.js"
+  headline = "Pesquisador @ Unicamp  <br> Humanidades Digitais | Python | Linux | TypeScript <br><br> Doutorando em Ciência Política, Unicamp"
+  bio = "**Pesquisador** | História Digital | Humanidades Digitais | Análise de Dados | Python  <br> **Desenvolvedor** | Linux | GTK4 | TypeScript | C# | .NET | JavaScript"
   links = [
     { linkedin = "https://www.linkedin.com/in/geraldohomero/" },
     { github = "https://github.com/geraldohomero" },

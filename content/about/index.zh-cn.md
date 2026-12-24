@@ -27,10 +27,9 @@ description: "关于我的介绍"
       <td style="vertical-align: middle; padding: 8px;">政治学博士生</td>
     </tr>
     <tr>
-      <td rowspan=4 style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="ufjf.png"/></td>
-      <td rowspan=4 style="vertical-align: middle; padding: 8px;"><a href="https://ufjf.br/international/" target="_blank">茹伊斯德福拉联邦大学</a></td>            
-    <tr>
-      <td style="vertical-align: middle; padding: 8px;">历史学硕士</td> 
+      <td rowspan="3" style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="ufjf.png"/></td>
+      <td rowspan="3" style="vertical-align: middle; padding: 8px;"><a href="https://ufjf.br/international/" target="_blank">茹伊斯德福拉联邦大学</a></td>
+      <td style="vertical-align: middle; padding: 8px;">历史学硕士</td>
     </tr>
     <tr>
       <td style="vertical-align: middle; padding: 8px;">历史教育学士</td>
@@ -38,33 +37,22 @@ description: "关于我的介绍"
     <tr>
       <td style="vertical-align: middle; padding: 8px;">历史学学士</td>
     </tr>
-    <thead>
     <tr>
-      <th></th>
-    </tr>
-    </thead>
-    <tr>
-      <td rowspan=2 style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="pucminas.png"/></td>
-      <td rowspan=2 style="vertical-align: middle; padding: 8px;"><a href="http://portal.pucminas.br/ari/" target="_blank">米纳斯吉拉斯天主教大学</a></td>
+      <td style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="pucminas.png"/></td>
+      <td style="vertical-align: middle; padding: 8px;"><a href="http://portal.pucminas.br/ari/" target="_blank">米纳斯吉拉斯天主教大学</a></td>
       <td style="vertical-align: middle; padding: 8px;">软件分析与开发副学位</td>
     </tr>
-    <thead>
     <tr>
-      <th>其他培训</th>
+      <th colspan="3" style="text-align: left; padding: 8px;">其他培训</th>
     </tr>
-    </thead>
     <tr>
-      <td rowspan=2 style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="usp.png"/></td>
-      <td rowspan=2 style="vertical-align: middle; padding: 8px;"><a href="https://mbauspesalq.com/en" target="_blank">圣保罗大学</a></td>
+      <td style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="usp.png"/></td>
+      <td style="vertical-align: middle; padding: 8px;"><a href="https://mbauspesalq.com/en" target="_blank">圣保罗大学</a></td>
       <td style="vertical-align: middle; padding: 8px;">Python 数据分析</td>
-    <thead>
-    <tr>
-      <th></th>
     </tr>
-    </thead>
     <tr>
-      <td rowspan=2 style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="uft.png"/></td>
-      <td rowspan=2 style="vertical-align: middle; padding: 8px;"><a href="https://www.uft.edu.br/" target="_blank">托坎廷斯联邦大学</a></td>
+      <td style="vertical-align: middle; padding: 8px;"><img class="customEntitityLogo" src="uft.png"/></td>
+      <td style="vertical-align: middle; padding: 8px;"><a href="https://www.uft.edu.br/" target="_blank">托坎廷斯联邦大学</a></td>
       <td style="vertical-align: middle; padding: 8px;">YouTube 文本数据的挖掘、主题建模与多变量分析</td>
     </tr>
   </tbody>
@@ -101,6 +89,7 @@ description: "关于我的介绍"
         <li>数据爬取 | BeautifulSoup | Scrapy</li>
       </ul>
     </td>
+    </tr>
   </tbody>
 </table>
 <table>
@@ -161,5 +150,4 @@ description: "关于我的介绍"
     </tr>
   </tbody>
 </table>
-<table>
 </div>
